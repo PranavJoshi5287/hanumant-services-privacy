@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Hanumant Services</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #F8F9FA;
+      color: #1C1C1E;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1A73E8 0%, #0D47A1 100%);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header .icon {
+      width: 64px;
+      height: 64px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+
+    header .icon svg {
+      width: 34px;
+      height: 34px;
+      fill: white;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      color: rgba(255,255,255,0.8);
+      font-size: 14px;
+      margin-top: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.95);
+      font-size: 12px;
+      padding: 5px 14px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,0.25);
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    .intro-card {
+      background: #EAF3FF;
+      border: 1px solid #B5D4F4;
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 36px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .intro-card svg {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      fill: #1A73E8;
+      margin-top: 2px;
+    }
+
+    .intro-card p {
+      font-size: 14px;
+      color: #185FA5;
+      line-height: 1.6;
+    }
+
+    section {
+      margin-bottom: 36px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #E5E5EA;
+    }
+
+    .section-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: #E8F0FE;
+      color: #1A73E8;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #1C1C1E;
+    }
+
+    p {
+      font-size: 15px;
+      color: #3A3A3C;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 12px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #3A3A3C;
+      padding: 5px 0 5px 22px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 6px;
+      top: 14px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #1A73E8;
+    }
+
+    .highlight-box {
+      background: #F2FFF5;
+      border: 1px solid #A8DBBA;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+
+    .highlight-box p {
+      font-size: 14px;
+      color: #1B5E35;
+      margin: 0;
+    }
+
+    .warn-box {
+      background: #FFF8E1;
+      border: 1px solid #FFD54F;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+
+    .warn-box p {
+      font-size: 14px;
+      color: #7B5800;
+      margin: 0;
+    }
+
+    .contact-card {
+      background: white;
+      border: 1px solid #E5E5EA;
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-top: 14px;
+    }
+
+    .contact-card .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid #F2F2F7;
+    }
+
+    .contact-card .row:last-child { border-bottom: none; }
+
+    .contact-card .row svg {
+      width: 18px;
+      height: 18px;
+      fill: #1A73E8;
+      flex-shrink: 0;
+    }
+
+    .contact-card .row span {
+      font-size: 14px;
+      color: #3A3A3C;
+    }
+
+    .contact-card .row a {
+      font-size: 14px;
+      color: #1A73E8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      border-top: 1px solid #E5E5EA;
+      background: white;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #8E8E93;
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 22px; }
+      main { padding: 28px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon">
+    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4a3 3 0 110 6 3 3 0 010-6zm0 13c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08A7.24 7.24 0 0112 18z"/></svg>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p>Hanumant Services</p>
+  <span class="badge">Last updated: June 2025</span>
+</header>
+
+<main>
+
+  <div class="intro-card">
+    <svg viewBox="0 0 24 24"><path d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+    <p>This Privacy Policy describes how <strong>Hanumant Services</strong> collects, uses, and protects your personal information when you use our mobile application. By using the app, you agree to the practices described here.</p>
+  </div>
+
+  <!-- 1 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <p>When you submit a service booking request through our app, we collect the following information:</p>
+    <ul>
+      <li><strong>Full Name</strong> — to identify you and address you correctly</li>
+      <li><strong>Mobile Number</strong> — to contact you about your booking and send status updates</li>
+      <li><strong>Address</strong> — to know the service location for our technician</li>
+      <li><strong>Preferred Date &amp; Time Slot</strong> — to schedule the service visit</li>
+      <li><strong>Services Requested</strong> — to assign the right technician</li>
+      <li><strong>Device FCM Token</strong> — to deliver push notifications about your booking status</li>
+    </ul>
+    <div class="highlight-box">
+      <p>We do <strong>not</strong> collect payment card details, passwords, government IDs, or any sensitive financial information. The OTP used for payment confirmation is generated by our admin and never stored after verification.</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <h2>How We Use Your Information</h2>
+    </div>
+    <p>The information you provide is used solely for the following purposes:</p>
+    <ul>
+      <li>Processing and managing your service booking request</li>
+      <li>Sending push notifications when your request is accepted or rejected</li>
+      <li>Allowing you to view your past requests in the app</li>
+      <li>Enabling our technician to contact you regarding your appointment</li>
+      <li>Generating and verifying a one-time payment OTP</li>
+    </ul>
+    <p>We do <strong>not</strong> use your data for advertising, marketing campaigns, or profiling purposes.</p>
+  </section>
+
+  <!-- 3 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <h2>Data Storage &amp; Security</h2>
+    </div>
+    <p>Your data is stored securely using <strong>Google Firebase Firestore</strong>, a cloud database service provided by Google LLC. Firebase applies industry-standard encryption in transit (TLS) and at rest.</p>
+    <ul>
+      <li>Your booking data is stored only as long as necessary to fulfill the service</li>
+      <li>Access to your data is restricted to authorised admin personnel only</li>
+      <li>No third party has access to your personal information</li>
+    </ul>
+    <div class="warn-box">
+      <p>While we take reasonable precautions to protect your data, no method of electronic storage is 100% secure. We encourage you to contact us immediately if you suspect any misuse of your information.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <h2>Third-Party Services</h2>
+    </div>
+    <p>Our app integrates with the following third-party services, each with their own privacy policies:</p>
+    <ul>
+      <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Messaging) — for data storage and push notifications</li>
+      <li><strong>Google AdMob</strong> — for displaying in-app advertisements. AdMob may collect device identifiers and usage data for ad personalisation</li>
+      <li><strong>WhatsApp</strong> — if you choose to contact our technician, you will be redirected to WhatsApp. We do not collect any data from that conversation</li>
+    </ul>
+    <p>We recommend reviewing the privacy policies of these third-party services independently.</p>
+  </section>
+
+  <!-- 5 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <h2>Push Notifications</h2>
+    </div>
+    <p>We use Firebase Cloud Messaging (FCM) to send you notifications when your service request status changes — for example, when it is accepted or rejected by our admin.</p>
+    <ul>
+      <li>Notifications are sent only in relation to your active booking requests</li>
+      <li>You can disable push notifications at any time through your device settings</li>
+      <li>Disabling notifications does not affect your ability to use the app</li>
+    </ul>
+  </section>
+
+  <!-- 6 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <h2>Advertising (Google AdMob)</h2>
+    </div>
+    <p>Our app displays advertisements provided by <strong>Google AdMob</strong>. These ads help us keep the app free for our users.</p>
+    <ul>
+      <li>AdMob may use your device's advertising ID to show relevant ads</li>
+      <li>We do not share any personally identifiable information with AdMob</li>
+      <li>You can opt out of personalised ads through your device's ad settings</li>
+    </ul>
+    <p>For more details, see Google's <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.</p>
+  </section>
+
+  <!-- 7 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>Our app is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has submitted their information through our app, please contact us and we will promptly delete it.</p>
+  </section>
+
+  <!-- 8 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">8</div>
+      <h2>Your Rights</h2>
+    </div>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Request access to the personal data we hold about you</li>
+      <li>Request correction of any inaccurate information</li>
+      <li>Request deletion of your data from our systems</li>
+    </ul>
+    <p>To exercise any of these rights, please contact us using the details in Section 10 below.</p>
+  </section>
+
+  <!-- 9 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">9</div>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date. Continued use of the app after changes constitutes acceptance of the revised policy.</p>
+    <p>We encourage you to review this page periodically to stay informed.</p>
+  </section>
+
+  <!-- 10 -->
+  <section>
+    <div class="section-header">
+      <div class="section-num">10</div>
+      <h2>Contact Us</h2>
+    </div>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:</p>
+    <div class="contact-card">
+      <div class="row">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <a href="mailto:pranav.joshi5287@gmail.com">pranav.joshi5287@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Hanumant Services. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
